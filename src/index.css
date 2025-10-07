@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: font1;
+    src: url(../public/font/Lausanne-300.woff2);
+}
+@font-face {
+    font-family: font2;
+    src: url(../public/font/Lausanne-500.woff2);
+}
+
+
+body{
+    overflow-x: hidden;
+}
+ 
+.moveLink{
+    opacity: 0;
+}
+
+.link:hover .moveLink{
+ opacity: 1;
+ transition: all 0.4s ease-in-out;
+}
+.moveX{
+    animation-name: moveAnimation;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+.moveX2{
+    animation-name: moveAnimation2;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+.moveX3{
+    animation-name: moveAnimation3;
+    animation-duration: 8s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+
+
+
+@keyframes moveAnimation {
+    from{
+        transform: translateX(0);
+    }
+
+    to{
+        transform: translateX(-56%);
+    }
+}
+@keyframes moveAnimation2 {
+    from{
+        transform: translateX(0);
+    }
+
+    to{
+        transform: translateX(-43%);
+    }
+}
+@keyframes moveAnimation3 {
+    from{
+        transform: translateX(0);
+    }
+
+    to{
+        transform: translateX(-67%);
+    }
+}
+
+
+.moveA{
+    animation-name: moveAnimation4;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes moveAnimation4 {
+    from{
+        transform: translateX(0);
+    }
+
+    to{
+        transform: translateX(-55%);
+    }
+}
+
+.moveB{
+    animation-name: moveAnimation5;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes moveAnimation5 {
+    from{
+        transform: translateX(-55%);
+    }
+
+    to{
+        transform: translateX(0);
+    }
+}
+
+
+
+
+::-webkit-scrollbar {
+  width: 10px;              
+}
+
+::-webkit-scrollbar-track {
+  background: #111;  
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #D3FD50;  
+  border-radius: 20px;       
+  border: 2px solid #111;     
+}
+
+* {
+  scrollbar-width: thin;              
+  scrollbar-color: #1d2700 #111;       
+}
