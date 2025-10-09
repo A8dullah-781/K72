@@ -6,7 +6,7 @@ const Contact = () => {
   return (
     <div className="h-screen w-screen  pt-[12vh] lg:pt-[4vh] overflow-hidden   flex flex-col gap-10 lg:gap-15 text-white bg-black">
     
-     <div className="leading-22">
+     <div className="leading-28">
       <div className="font-[font2] text-[5vw]  lg:text-[4vw]  uppercase   text-center">
      Ready to talk about your
       </div>
